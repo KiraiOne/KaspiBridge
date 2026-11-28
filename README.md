@@ -6,6 +6,7 @@
 
 > ⚠️ Бұл ресми Kaspi өнімі емес және Kaspi.kz-пен байланысы жоқ. Тек өз құрылғыңыздағы хабарландыруларды оқиды.
 
+Дайын KaspiWs.exe - [жүктеу](https://kirai.space/dw/kaspiws.exe) (https://kirai.space/dw/kaspiws.exe)
 ---
 
 ## Мазмұны
